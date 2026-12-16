@@ -1,49 +1,31 @@
-<!-- hi, thanks for looking around. -->
+# Dhriman Deka
 
-<p align="center">
-  <img src="./assets/field-hero.svg" alt="Astroknot sheep, a hand-drawn orbital illustration and live upstream pull request numbers" width="100%">
-</p>
+I’m a software engineer working on machine learning systems. I contribute to Python libraries for retrieval, model serving, and observability. I studied economics at IISER Bhopal.
 
-hi, i'm dhriman.
+## Selected open source contributions
 
-i studied economics at IISER Bhopal and ended up working on machine learning systems. lately i've spent a lot of time in other people's repositories. i like finding out why something broke, fixing it, and seeing whether the fix survives review.
+| Project | Merged change |
+| :--- | :--- |
+| **Haystack** | [Fixed a FAISS retrieval bug](https://github.com/deepset-ai/haystack-core-integrations/pull/4323) that could hide valid matches when metadata filters removed the first results. |
+| **MLflow** | [Mapped Gemini safety blocks](https://github.com/mlflow/mlflow/pull/27018) to the gateway’s `content_filter` finish reason so clients can identify filtered responses. |
+| **Pydantic Logfire** | [Corrected tracing for Python generators](https://github.com/pydantic/logfire/pull/2785) so closing a generator early no longer records an application error. |
+| **Qdrant** | [Aligned the gRPC client’s default tokenizer](https://github.com/qdrant/qdrant-client/pull/1617) with the expected `word` default for text indexes. |
 
-and yes, the sheep in [@astroknot-sheep](https://github.com/astroknot-sheep) was deliberate. 🐑
+[All merged pull requests ↗](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aastroknot-sheep)
 
-**[pull requests](https://github.com/pulls?q=is%3Apr+author%3Aastroknot-sheep)** · **[my repositories](https://github.com/astroknot-sheep?tab=repositories)** · **[discussions](https://github.com/astroknot-sheep/astroknot-sheep/discussions)**
+## Experiments
 
----
+- **[Learning to play Ludo](https://github.com/astroknot-sheep/Reinforcement_Learning_DQN_for_Ludo)** — Training a Double DQN agent with prioritized experience replay.
+- **[Transformers for financial time series](https://github.com/astroknot-sheep/finance_transformer)** — Adapting the Transformer architecture to continuous financial data.
 
-## some fixes that made it upstream
+<details>
+<summary>Open source activity and merge history</summary>
 
-these are the kind of contributions i enjoy: specific bugs, readable changes, and a review thread where someone makes the code better.
+Public pull requests to repositories I don’t own. Updated by [GitHub Actions](https://github.com/astroknot-sheep/astroknot-sheep/actions).
 
-- **[MLflow](https://github.com/mlflow/mlflow/pull/27018)** — Gemini safety blocks weren't being reported as content-filter events. fixed how the gateway handles them.
-- **[Qdrant Client](https://github.com/qdrant/qdrant-client/pull/1617)** — the default tokenizer for a gRPC text index wasn't matching the expected `word` default.
-- **[Haystack](https://github.com/deepset-ai/haystack/pull/13437)** — corrected line ranges when `PythonCodeSplitter` makes secondary splits.
-- **[Logfire](https://github.com/pydantic/logfire/pull/2785)** — closing a generator early shouldn't look like an application error.
-- **[Sentence Transformers](https://github.com/huggingface/sentence-transformers/pull/4246)** — fixed a broken training-arguments import in the examples.
+![Monthly pull requests opened and merged](./assets/field-pulse.svg)
 
-there are more. the actual code and discussions are linked, so you don't have to take my word for any of it.
-
-## pull requests, over time
-
-<img src="./assets/field-pulse.svg" alt="A chart showing public upstream PRs opened and merged each month" width="100%">
-
-<details open>
-<summary><strong>where i've contributed — by repository</strong></summary>
-
-<img src="./assets/field-atlas.svg" alt="Repositories sorted by the number of PRs I've opened" width="100%">
-
-</details>
-
-<img src="./assets/field-trail.svg" alt="Days I opened PRs during the past year" width="100%">
-
-<sub>the numbers above count public PRs to repositories i don't own. PRs to my own repos aren't mixed in. data comes from GitHub and refreshes daily; this heatmap is about PRs, not commits.</sub>
-
-### merged PRs — with dates and times
-
-this is the complete upstream merge history, newest first. the timestamps come from GitHub's actual merge events, not the date the PR was closed.
+### Merged pull requests
 
 <!-- MERGED_HISTORY_START -->
 | Merged at (UTC) | PR | Repository | Time to merge |
@@ -64,7 +46,7 @@ this is the complete upstream merge history, newest first. the timestamps come f
 | 22 Oct 2026, 06:44 UTC | [fix: default the text index tokenizer to word in grpc create_payload_index](https://github.com/qdrant/qdrant-client/pull/1617) | qdrant/qdrant-client | 8.4 hours |
 <!-- MERGED_HISTORY_END -->
 
-### recent PRs
+### Recent pull requests
 
 <!-- LIVE_PRS_START -->
 | Opened | Pull request | Repo | Status |
@@ -78,39 +60,4 @@ this is the complete upstream merge history, newest first. the timestamps come f
 | 2026-11-16 | [fix(sqlalchemy): keep colons in SQL string literals literal](https://github.com/deepset-ai/haystack-core-integrations/pull/4279) | deepset-ai/haystack-core-integrations | merged |
 <!-- LIVE_PRS_END -->
 
-[all pull requests](https://github.com/pulls?q=is%3Apr+author%3Aastroknot-sheep) · [merged upstream](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aastroknot-sheep) · [still open](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aastroknot-sheep)
-
----
-
-## things i'm making
-
-**[KONARQ_MATRI](https://github.com/astroknot-sheep/KONARQ_MATRI)**  
-a mental-health support project. i'm thinking about privacy, referrals, and where software should step aside for a human.
-
-**[finance_transformer](https://github.com/astroknot-sheep/finance_transformer)**  
-trying transformer models on financial time series. mostly a lesson in how convincing noise can look.
-
-**[DQN for Ludo](https://github.com/astroknot-sheep/Reinforcement_Learning_DQN_for_Ludo)**  
-double DQN, prioritized experience replay, and a game that makes the experiments less abstract.
-
-<details>
-<summary>older experiments and side projects</summary>
-
-- [TWS_WriterAgent](https://github.com/astroknot-sheep/TWS_WriterAgent) — experimenting with agents.
-- [ML_project_final](https://github.com/astroknot-sheep/ML_project_final) — an earlier machine learning project.
-- [mlproject](https://github.com/astroknot-sheep/mlproject) — an old sandbox.
-- [data-gravity-portfolio](https://github.com/astroknot-sheep/data-gravity-portfolio) — another work in progress.
-
 </details>
-
-## the usual tools
-
-Python, PyTorch, TypeScript, Git, Docker, Jupyter. depends what i'm breaking that week.
-
-## say hello
-
-have a question about a PR? spotted a mistake? working on something similar?
-
-you can [open a discussion](https://github.com/astroknot-sheep/astroknot-sheep/discussions). i don't mind questions, including beginner ones.
-
-<sub>this profile's graphs are generated in-repo with Python and GitHub Actions. [source code](./scripts/generate_pr_dashboard.py).</sub>
