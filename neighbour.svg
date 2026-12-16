@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 244" width="900" height="244" role="img" aria-labelledby="title desc">
+<title id="title">The eleventh neighbour</title>
+<desc id="desc">For top_k of one, all ten nearest neighbours fail the metadata filter. The eleventh is the only match.</desc>
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#89a7cf" opacity=".27"/></pattern>
+<linearGradient id="night"><stop stop-color="#101727"/><stop offset="1" stop-color="#192f43"/></linearGradient>
+</defs>
+<rect width="900" height="244" rx="14" fill="url(#night)"/>
+<rect x="380" width="510" height="244" fill="url(#grid)"/>
+<g font-family="monospace" fill="#8befcf" font-size="15">
+<text x="36" y="43" letter-spacing="2">HAYSTACK  /  FAISS    #4323</text>
+<text x="34" y="107" font-family="Georgia,serif" font-size="49" fill="#fff5dd">The eleventh</text>
+<text x="34" y="157" font-family="Georgia,serif" font-size="49" font-style="italic" fill="#fff5dd">neighbour</text>
+<text x="36" y="208" fill="#c1d1e4" font-size="17">top_k = 1   ·   10 filtered out</text>
+<g fill="none" stroke="#7dabcc"><circle cx="587" cy="122" r="100" stroke-dasharray="5 5" fill="#729bd1" fill-opacity=".08"/><circle cx="587" cy="122" r="67" opacity=".32"/><circle cx="587" cy="122" r="34" opacity=".32"/></g>
+<path d="M587 122 L775 80" stroke="#8befcf" stroke-dasharray="3 4"/>
+<circle cx="587" cy="122" r="6" fill="#fff5dd"/>
+<text x="577" y="145" text-anchor="middle" fill="#fff5dd">query</text>
+<g stroke="#ff997f" stroke-width="3" stroke-linecap="round">
+<path d="M516 91l8 8m0 -8l-8 8"/>
+<path d="M546 55l8 8m0 -8l-8 8"/>
+<path d="M603 44l8 8m0 -8l-8 8"/>
+<path d="M648 71l8 8m0 -8l-8 8"/>
+<path d="M561 87l8 8m0 -8l-8 8"/>
+<path d="M616 126l8 8m0 -8l-8 8"/>
+<path d="M529 142l8 8m0 -8l-8 8"/>
+<path d="M553 197l8 8m0 -8l-8 8"/>
+<path d="M611 175l8 8m0 -8l-8 8"/>
+<path d="M661 149l8 8m0 -8l-8 8"/>
+</g>
+<circle cx="775" cy="80" r="22" fill="#8befcf" opacity=".12"/><path fill="#8befcf" d="M775 69l11 11-11 11-11-11z"/>
+<text x="775" y="124" text-anchor="middle" font-size="18">#11</text><text x="775" y="146" text-anchor="middle">only match</text>
+</g></svg>
