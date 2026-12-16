@@ -1,22 +1,20 @@
-# Dhriman Deka
+**Dhriman Deka** &nbsp; / &nbsp; [pull requests](https://github.com/pulls?q=is%3Apr+author%3Aastroknot-sheep) · [repositories](https://github.com/astroknot-sheep?tab=repositories) · [say hello](https://github.com/astroknot-sheep/astroknot-sheep/discussions)
 
-I’m a software engineer working on machine learning systems. I contribute to Python libraries for retrieval, model serving, and observability. I studied economics at IISER Bhopal.
+I studied economics at IISER Bhopal. Now I work on ML infrastructure. Here’s a bug I worked on in Haystack.
 
-## Selected open source contributions
+[![The eleventh neighbour. A FAISS query asks for one result. The ten nearest documents fail the filter, and the eleventh is the only match.](./neighbour.svg)](https://github.com/deepset-ai/haystack-core-integrations/pull/4323)
 
-| Project | Merged change |
-| :--- | :--- |
-| **Haystack** | [Fixed a FAISS retrieval bug](https://github.com/deepset-ai/haystack-core-integrations/pull/4323) that could hide valid matches when metadata filters removed the first results. |
-| **MLflow** | [Mapped Gemini safety blocks](https://github.com/mlflow/mlflow/pull/27018) to the gateway’s `content_filter` finish reason so clients can identify filtered responses. |
-| **Pydantic Logfire** | [Corrected tracing for Python generators](https://github.com/pydantic/logfire/pull/2785) so closing a generator early no longer records an application error. |
-| **Qdrant** | [Aligned the gRPC client’s default tokenizer](https://github.com/qdrant/qdrant-client/pull/1617) with the expected `word` default for text indexes. |
+`filter_documents()` found the document. Add a vector search with the same filter and you could get `[]`.
 
-[All merged pull requests ↗](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aastroknot-sheep)
+Ask for one result and the FAISS store would fetch ten neighbours, apply the filter and stop. My regression test put the only match **last**. I tried doubling the search window on each retry. During review, we settled on one retry over the full index if the first pass came up short. [Read the patch and review →](https://github.com/deepset-ai/haystack-core-integrations/pull/4323)
 
-## Experiments
+### Other bugs I’ve worked on
 
-- **[Learning to play Ludo](https://github.com/astroknot-sheep/Reinforcement_Learning_DQN_for_Ludo)** — Training a Double DQN agent with prioritized experience replay.
-- **[Transformers for financial time series](https://github.com/astroknot-sheep/finance_transformer)** — Adapting the Transformer architecture to continuous financial data.
+- [Can you close a Python generator without logging an error?](https://github.com/pydantic/logfire/pull/2785) · Pydantic Logfire
+- [How should a gateway report a response blocked by Gemini?](https://github.com/mlflow/mlflow/pull/27018) · MLflow
+- [Which lines did this chunk of Python come from?](https://github.com/deepset-ai/haystack/pull/13437) · Haystack
+
+I also play guitar and [teach a Double DQN agent to play Ludo](https://github.com/astroknot-sheep/Reinforcement_Learning_DQN_for_Ludo). My economics degree still turns up in [experiments with financial time series](https://github.com/astroknot-sheep/finance_transformer).
 
 <details>
 <summary>Open source activity and merge history</summary>
