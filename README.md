@@ -28,6 +28,8 @@ Public pull requests to repositories I don’t own. Updated by [GitHub Actions](
 <!-- MERGED_HISTORY_START -->
 | Merged at (UTC) | PR | Repository | Time to merge |
 |:--|:--|:--|--:|
+| 18 Dec 2026, 03:13 UTC | [Add partitioned parameter to del_cookie()](https://github.com/aio-libs/aiohttp/pull/14097) | aio-libs/aiohttp | 57.1 days |
+| 17 Dec 2026, 14:11 UTC | [fix(weaviate): ask for a vector index when creating a collection without vector settings](https://github.com/deepset-ai/haystack-core-integrations/pull/4471) | deepset-ai/haystack-core-integrations | 1.9 days |
 | 15 Dec 2026, 14:59 UTC | [fix(chroma): support list metadata in unique value methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4442) | deepset-ai/haystack-core-integrations | 4.0 days |
 | 10 Dec 2026, 16:57 UTC | [fix(faiss): support list and dict metadata in unique value methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4424) | deepset-ai/haystack-core-integrations | 1.1 days |
 | 08 Dec 2026, 17:33 UTC | [fix: Qdrant - match no documents for an empty `in` filter](https://github.com/deepset-ai/haystack-core-integrations/pull/4346) | deepset-ai/haystack-core-integrations | 11.1 days |
@@ -49,13 +51,13 @@ Public pull requests to repositories I don’t own. Updated by [GitHub Actions](
 <!-- LIVE_PRS_START -->
 | Opened | Pull request | Repo | Status |
 |:--|:--|:--|:--|
-| 2026-12-15 | [fix(weaviate): ask for a vector index when creating a collection without vector settings](https://github.com/deepset-ai/haystack-core-integrations/pull/4471) | deepset-ai/haystack-core-integrations | open |
+| 2026-12-17 | [fix(weaviate): return all unique values in metadata methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4498) | deepset-ai/haystack-core-integrations | open |
+| 2026-12-15 | [fix(weaviate): ask for a vector index when creating a collection without vector settings](https://github.com/deepset-ai/haystack-core-integrations/pull/4471) | deepset-ai/haystack-core-integrations | merged |
 | 2026-12-11 | [fix(chroma): support list metadata in unique value methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4442) | deepset-ai/haystack-core-integrations | merged |
 | 2026-12-09 | [fix(faiss): support list and dict metadata in unique value methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4424) | deepset-ai/haystack-core-integrations | merged |
 | 2026-11-27 | [fix: Qdrant - match no documents for an empty `in` filter](https://github.com/deepset-ai/haystack-core-integrations/pull/4346) | deepset-ai/haystack-core-integrations | merged |
 | 2026-11-25 | [fix: keep the text of tables nested in DOCX table cells](https://github.com/deepset-ai/haystack/pull/13906) | deepset-ai/haystack | closed |
 | 2026-11-24 | [fix(faiss): keep searching when filters drop the first candidates](https://github.com/deepset-ai/haystack-core-integrations/pull/4323) | deepset-ai/haystack-core-integrations | merged |
-| 2026-11-16 | [fix(sqlalchemy): keep colons in SQL string literals literal](https://github.com/deepset-ai/haystack-core-integrations/pull/4279) | deepset-ai/haystack-core-integrations | merged |
 <!-- LIVE_PRS_END -->
 
 </details>
