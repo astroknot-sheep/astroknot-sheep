@@ -28,6 +28,7 @@ Public pull requests to repositories I don’t own. Updated by [GitHub Actions](
 <!-- MERGED_HISTORY_START -->
 | Merged at (UTC) | PR | Repository | Time to merge |
 |:--|:--|:--|--:|
+| 18 Dec 2026, 16:13 UTC | [fix(weaviate): return all unique values in metadata methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4498) | deepset-ai/haystack-core-integrations | 1.0 days |
 | 18 Dec 2026, 03:13 UTC | [Add partitioned parameter to del_cookie()](https://github.com/aio-libs/aiohttp/pull/14097) | aio-libs/aiohttp | 57.1 days |
 | 17 Dec 2026, 14:11 UTC | [fix(weaviate): ask for a vector index when creating a collection without vector settings](https://github.com/deepset-ai/haystack-core-integrations/pull/4471) | deepset-ai/haystack-core-integrations | 1.9 days |
 | 15 Dec 2026, 14:59 UTC | [fix(chroma): support list metadata in unique value methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4442) | deepset-ai/haystack-core-integrations | 4.0 days |
@@ -51,7 +52,7 @@ Public pull requests to repositories I don’t own. Updated by [GitHub Actions](
 <!-- LIVE_PRS_START -->
 | Opened | Pull request | Repo | Status |
 |:--|:--|:--|:--|
-| 2026-12-17 | [fix(weaviate): return all unique values in metadata methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4498) | deepset-ai/haystack-core-integrations | open |
+| 2026-12-17 | [fix(weaviate): return all unique values in metadata methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4498) | deepset-ai/haystack-core-integrations | merged |
 | 2026-12-15 | [fix(weaviate): ask for a vector index when creating a collection without vector settings](https://github.com/deepset-ai/haystack-core-integrations/pull/4471) | deepset-ai/haystack-core-integrations | merged |
 | 2026-12-11 | [fix(chroma): support list metadata in unique value methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4442) | deepset-ai/haystack-core-integrations | merged |
 | 2026-12-09 | [fix(faiss): support list and dict metadata in unique value methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4424) | deepset-ai/haystack-core-integrations | merged |
