@@ -28,6 +28,7 @@ Public pull requests to repositories I don’t own. Updated by [GitHub Actions](
 <!-- MERGED_HISTORY_START -->
 | Merged at (UTC) | PR | Repository | Time to merge |
 |:--|:--|:--|--:|
+| 23 Dec 2026, 21:06 UTC | [fix(html): keep colspan and rowspan of merged cells in text_as_html](https://github.com/Unstructured-IO/unstructured/pull/4658) | Unstructured-IO/unstructured | 50.6 days |
 | 18 Dec 2026, 16:13 UTC | [fix(weaviate): return all unique values in metadata methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4498) | deepset-ai/haystack-core-integrations | 1.0 days |
 | 18 Dec 2026, 03:13 UTC | [Add partitioned parameter to del_cookie()](https://github.com/aio-libs/aiohttp/pull/14097) | aio-libs/aiohttp | 57.1 days |
 | 17 Dec 2026, 14:11 UTC | [fix(weaviate): ask for a vector index when creating a collection without vector settings](https://github.com/deepset-ai/haystack-core-integrations/pull/4471) | deepset-ai/haystack-core-integrations | 1.9 days |
