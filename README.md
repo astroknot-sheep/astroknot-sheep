@@ -53,13 +53,13 @@ Public pull requests to repositories I don’t own. Updated by [GitHub Actions](
 <!-- LIVE_PRS_START -->
 | Opened | Pull request | Repo | Status |
 |:--|:--|:--|:--|
+| 2026-12-30 | [fix(aws-pricing-mcp-server): include AWS Pricing API prices in cost reports](https://github.com/awslabs/mcp/pull/5456) | awslabs/mcp | open |
 | 2026-12-28 | [fix(faiss): read metadata fields named like Document attributes from meta](https://github.com/deepset-ai/haystack-core-integrations/pull/4582) | deepset-ai/haystack-core-integrations | open |
 | 2026-12-17 | [fix(weaviate): return all unique values in metadata methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4498) | deepset-ai/haystack-core-integrations | merged |
 | 2026-12-15 | [fix(weaviate): ask for a vector index when creating a collection without vector settings](https://github.com/deepset-ai/haystack-core-integrations/pull/4471) | deepset-ai/haystack-core-integrations | merged |
 | 2026-12-11 | [fix(chroma): support list metadata in unique value methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4442) | deepset-ai/haystack-core-integrations | merged |
 | 2026-12-09 | [fix(faiss): support list and dict metadata in unique value methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4424) | deepset-ai/haystack-core-integrations | merged |
 | 2026-11-27 | [fix: Qdrant - match no documents for an empty `in` filter](https://github.com/deepset-ai/haystack-core-integrations/pull/4346) | deepset-ai/haystack-core-integrations | merged |
-| 2026-11-25 | [fix: keep the text of tables nested in DOCX table cells](https://github.com/deepset-ai/haystack/pull/13906) | deepset-ai/haystack | closed |
 <!-- LIVE_PRS_END -->
 
 </details>
