@@ -28,6 +28,7 @@ Public pull requests to repositories I don’t own. Updated by [GitHub Actions](
 <!-- MERGED_HISTORY_START -->
 | Merged at (UTC) | PR | Repository | Time to merge |
 |:--|:--|:--|--:|
+| 30 Dec 2026, 18:13 UTC | [fix(faiss): read metadata fields named like Document attributes from meta](https://github.com/deepset-ai/haystack-core-integrations/pull/4582) | deepset-ai/haystack-core-integrations | 2.5 days |
 | 23 Dec 2026, 21:06 UTC | [fix(html): keep colspan and rowspan of merged cells in text_as_html](https://github.com/Unstructured-IO/unstructured/pull/4658) | Unstructured-IO/unstructured | 50.6 days |
 | 18 Dec 2026, 16:13 UTC | [fix(weaviate): return all unique values in metadata methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4498) | deepset-ai/haystack-core-integrations | 1.0 days |
 | 18 Dec 2026, 03:13 UTC | [Add partitioned parameter to del_cookie()](https://github.com/aio-libs/aiohttp/pull/14097) | aio-libs/aiohttp | 57.1 days |
@@ -54,7 +55,7 @@ Public pull requests to repositories I don’t own. Updated by [GitHub Actions](
 | Opened | Pull request | Repo | Status |
 |:--|:--|:--|:--|
 | 2026-12-30 | [fix(aws-pricing-mcp-server): include AWS Pricing API prices in cost reports](https://github.com/awslabs/mcp/pull/5456) | awslabs/mcp | open |
-| 2026-12-28 | [fix(faiss): read metadata fields named like Document attributes from meta](https://github.com/deepset-ai/haystack-core-integrations/pull/4582) | deepset-ai/haystack-core-integrations | open |
+| 2026-12-28 | [fix(faiss): read metadata fields named like Document attributes from meta](https://github.com/deepset-ai/haystack-core-integrations/pull/4582) | deepset-ai/haystack-core-integrations | merged |
 | 2026-12-17 | [fix(weaviate): return all unique values in metadata methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4498) | deepset-ai/haystack-core-integrations | merged |
 | 2026-12-15 | [fix(weaviate): ask for a vector index when creating a collection without vector settings](https://github.com/deepset-ai/haystack-core-integrations/pull/4471) | deepset-ai/haystack-core-integrations | merged |
 | 2026-12-11 | [fix(chroma): support list metadata in unique value methods](https://github.com/deepset-ai/haystack-core-integrations/pull/4442) | deepset-ai/haystack-core-integrations | merged |
